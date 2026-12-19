@@ -10,7 +10,6 @@ def search_gog(query: str) -> list[GameSearchResult]:
     url = settings.GOG_CATALOG_URL
     params = {
         "limit": 20,
-        "productType": "in:game",
         "order": "desc:score",
         "query": query,
     }
